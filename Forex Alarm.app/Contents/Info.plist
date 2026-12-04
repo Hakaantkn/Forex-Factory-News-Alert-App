@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleName</key><string>Forex Alarm</string>
+  <key>CFBundleDisplayName</key><string>Forex Alarm</string>
+  <key>CFBundleIdentifier</key><string>local.knka.forexalarm</string>
+  <key>CFBundleExecutable</key><string>ForexAlarm</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>CFBundleShortVersionString</key><string>1.0</string>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>NSCalendarsFullAccessUsageDescription</key><string>Seçtiğiniz USD haberlerini Mac Takvim’e 10 dakika önceden uyarı eklemek için takvim erişimi gerekir.</string>
+  <key>NSCalendarsUsageDescription</key><string>Seçtiğiniz USD haberlerini Mac Takvim’e kaydetmek için takvim erişimi gerekir.</string>
+</dict></plist>
