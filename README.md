@@ -1,24 +1,17 @@
-# Forex Alarm
+# News Alert
 
-<a href="https://github.com/Hakaantkn/Forex-Factory-News-Alert-App/releases/latest/download/ForexAlarm-macOS-universal.zip"><strong>Download for Mac</strong></a>
+**[Download for Mac](https://github.com/Hakaantkn/Forex-Factory-News-Alert-App/releases/latest/download/NewsAlert-macOS-universal.zip)** · [Release notes and SHA-256 checksum](https://github.com/Hakaantkn/Forex-Factory-News-Alert-App/releases/latest)
 
-A native macOS app that lists this week’s red-impact USD news from Forex Factory. Select individual headlines or use **Select all**, then save them to Apple Calendar with an alert 10 minutes before the news.
+News Alert (formerly Forex Alarm) lists high-impact events from Forex Factory. Filter by USD, EUR, CAD, GBP, JPY, AUD, NZD, CHF or CNY. Select individual events or use **Select all** to add them to Apple Calendar.
 
-## Requirements
+## Update or install
 
-- macOS 14 or later
-- Internet connection
-- Apple Calendar access when saving events
-- Universal build for Apple Silicon and Intel Macs
+- **Forex Alarm v1.2.0** users can click **Güncellemeleri denetle** in the app to update to News Alert.
+- **New users and older versions** can download the ZIP above, unzip it and move **News Alert.app** to Applications. This build is not notarized by Apple.
+- Requires macOS 14 or later on Apple Silicon or Intel, an internet connection and Calendar access to save or remove events.
 
-## First launch
+## Settings and alerts
 
-This release is not notarized with an Apple Developer ID. If macOS blocks it, after unzipping the app in Downloads, open Terminal and run:
-
-```sh
-xattr -dr com.apple.quarantine "$HOME/Downloads/Forex Alarm.app"
-```
-
-If the app is in another folder, change the path in that command. Then open **Forex Alarm.app**.
-
-See the [latest release](https://github.com/Hakaantkn/Forex-Factory-News-Alert-App/releases/latest) for the ZIP and SHA-256 checksum.
+- English is the default. Choose **Settings → Language → Türkçe** to switch to Turkish. Your choice is saved.
+- Set alerts from 1 to 1440 minutes before an event. The default is 10 minutes. Changing this setting leaves existing alerts unchanged.
+- Click a headline for an explanation when available. For events added with v1.2.1, **Remove from Calendar** removes that event and its alert. You can add the event again.
